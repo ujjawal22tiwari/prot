@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ujjawal Tiwari</title>
+  <meta name="description" content="Ujjawal Tiwari — Full-Stack Developer & Smart Contract Architect. Building scalable Web2 apps and secure Web3 DApps." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="noise"></div>
+  <div id="cursor" class="cursor"></div>
+  <div id="cursor-trail" class="cursor-trail"></div>
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <div class="preloader-content">
+      <span class="preloader-count" id="preloader-count">0</span><span class="preloader-percent">%</span>
+    </div>
+    <div class="preloader-bar">
+      <div id="preloader-progress" style="width:0%; height:100%; background:var(--red); transition: width 0.1s linear;"></div>
+    </div>
+  </div>
+
+  <!-- NAV -->      
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <img src="logo.png" alt="UT Logo" class="nav-logo-img" />
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about"       class="nav-link">About</a></li>
+        <li><a href="#experience"  class="nav-link">Experience</a></li>
+        <li><a href="#projects"    class="nav-link">Projects</a></li>
+        <li><a href="#clients"     class="nav-link">Client Work</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#skills"      class="nav-link">Skills</a></li>
+        <li><a href="#contact"     class="nav-link">Contact</a></li>
+      </ul>
+      <a href="mailto:ujjawal.0x@gmail.com" class="nav-cta" id="nav-hire-btn">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-bg-text">DEVELOPER</div>
+    <div class="hero-accent-bar"></div>
+
+    <div class="hero-grid">
+
+      <!-- TEXT -->
+      <div class="hero-text">
+        <div class="hero-label">Full-Stack &amp; Web3 Developer</div>
+
+        <h1 class="hero-name">
+          <span class="first">Ujjawal</span>
+          <span class="last" data-text="Tiwari">Tiwari</span>
+        </h1>
+
+        <div class="hero-typed-row">
+          <div class="hero-typed-dash"></div>
+          <p class="hero-tagline">
+            <span id="typed"></span><span class="typed-cursor">_</span>
+          </p>
+        </div>
+
+        <p class="hero-desc">
+          Building at the intersection of
+          <span class="hl">Web2</span> and <span class="hl">Web3</span>.
+          IIT student crafting scalable apps and on-chain protocols.
+          Previously at <span class="hl">The Skybrisk</span>.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-red"     id="view-work-btn">View My Work</a>
+          <a href="#contact"  class="btn btn-outline" id="get-in-touch-btn">Let's Talk</a>
+          <a href="resume.pdf" class="btn btn-ghost"  id="download-cv-btn" target="_blank">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" style="vertical-align: middle; margin-right: 6px; margin-top: -2px;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Resume
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num">2+</span>
+            <span class="stat-label">Projects Shipped</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">8.74</span>
+            <span class="stat-label">IIT GPA</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">∞</span>
+            <span class="stat-label">Lines of Code</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PHOTOhero-photo.png -->
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-frame" id="photoFrame">
+          <div class="photo-inner-corners"></div>
+          <div class="hero-photo-img-wrap">
+            <img
+               src="ut.jpeg"
+           
+              alt="Ujjawal Tiwari — Web3 Developer"
+              id="hero-profile-photo"
+            />
+          </div>
+          <div class="photo-label">// Ujjawal Tiwari</div>
+          <div class="photo-index">01</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-eyebrow">
+        <div class="section-rule"></div>
+        <span class="section-tag">About</span>
+        <span class="section-num">01 / 07</span>
+      </div>
+      <h2 class="section-title">
+        <span class="filled">Who I</span><br>
+        <span class="outline">Am</span>
+      </h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I am a <strong>Full-Stack Developer</strong> obsessed with architecting the decentralized future. Currently pursuing my <strong>Bachelor of Engineering at IIT</strong> (GPA: 8.74), I forge the critical link between resilient backend infrastructure and next-generation blockchain protocols.</p>
+          <p>Whether I am designing lightning-fast APIs with Node.js or deploying gas-optimized Solidity smart contracts on Ethereum, my engineering philosophy revolves around uncompromised security, infinite scalability, and pristine code.</p>
+          <p>Having recently concluded a <strong>Full Stack Developer Internship at The Skybrisk</strong> (Jan '26), my focus remains on engineering robust DApps that shatter the limits of what is possible on-chain.</p>
+          <div class="about-links">
+            <a href="mailto:ujjawal.0x@gmail.com" class="about-link" id="email-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              ujjawal.0x@gmail.com
+            </a>
+            <a href="tel:7238968662" class="about-link" id="phone-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.87 9.8 19.79 19.79 0 01.8 1.22 2 2 0 012.78 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 7.91a16 16 0 006 6l.91-.91a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              +91 72389 68662
+            </a>
+          </div>
+        </div>
+        <div class="about-cards">
+          <div class="about-card card" id="iit-card">
+            <div class="card-num">01</div>
+            <div class="card-content">
+              <h3>IIT Student</h3>
+              <p>Bachelor of Engineering</p>
+              <span class="card-meta">GPA: 8.74 · 2024 – Present</span>
+            </div>
+          </div>
+          <div class="about-card card" id="web3-card">
+            <div class="card-num">02</div>
+            <div class="card-content">
+              <h3>Web3 Builder</h3>
+              <p>Smart Contracts &amp; DApps</p>
+              <span class="card-meta">Solidity · Hardhat · Ethers.js</span>
+            </div>
+          </div>
+          <div class="about-card card" id="fullstack-card">
+            <div class="card-num">03</div>
+            <div class="card-content">
+              <h3>Full-Stack Dev</h3>
+              <p>React · Node.js · MongoDB</p>
+              <span class="card-meta">REST APIs · Scalable Systems</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section section-dark">
+    <div class="container">
+      <div class="section-eyebrow">
+        <div class="section-rule"></div>
+        <span class="section-tag">Experience</span>
+        <span class="section-num">02 / 07</span>
+      </div>
+      <h2 class="section-title">
+        <span class="filled">Where I've</span><br>
+        <span class="outline">Worked</span>
+      </h2>
+      <div class="timeline" id="timeline">
+
+        <div class="timeline-item reveal" id="exp-skybrisk">
+          <div class="timeline-dot active"></div>
+          <div class="exp-content card">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">Full Stack Developer Intern</h3>
+                <span class="exp-company">The Skybrisk</span>
+              </div>
+              <div class="exp-meta">
+                <span class="exp-date">Nov '25 — Jan '26</span>
+                <span class="exp-badge completed-badge">Completed</span>
+              </div>
+            </div>
+            <p class="exp-desc">Built end-to-end web apps using modern JS frameworks for frontend and RESTful APIs for backend, boosting usability and cross-platform compatibility.</p>
+            <div class="tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">Remote</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" id="exp-univote">
+          <div class="timeline-dot"></div>
+          <div class="exp-content card">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">Smart Contract Architect</h3>
+                <span class="exp-company">UniVote</span>
+              </div>
+              <div class="exp-meta">
+                <span class="exp-date">Jan '25 — Jul '25</span>
+                <span class="exp-badge">6 months</span>
+              </div>
+            </div>
+            <p class="exp-desc">Developed secure smart contract protocols using Solidity, Hardhat, and Web3.js to enhance voting integrity and transparency in decentralized election systems.</p>
+            <div class="tags">
+              <span class="tag tag-red">Solidity</span>
+              <span class="tag tag-red">Hardhat</span>
+              <span class="tag tag-red">Web3.js</span>
+              <span class="tag">Decentralized Voting</span>
+              <span class="tag">Remote</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE TICKER -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-inner">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" class="m-logo"/> <span>React</span><span class="m-dot">▪</span>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" class="m-logo"/> <span>Node.js</span><span class="m-dot">▪</span>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/solidjs/solidjs-original.svg" class="m-logo"/> <span>Solidity</span><span class="m-dot">▪</span>
+      <span>Hardhat</span><span class="m-dot">▪</span>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" class="m-logo"/> <span>MongoDB</span><span class="m-dot">▪</span>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" class="m-logo"/> <span>Python</span><span class="m-dot">▪</span>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" class="m-logo"/> <span>JavaScript</span><span class="m-dot">▪</span>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" class="m-logo" style="filter: invert(1);"/> <span>Express</span><span class="m-dot">▪</span>
+      
+      <!-- duplicate for seamless loop -->
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" class="m-logo"/> <span>React</span><span class="m-dot">▪</span>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" class="m-logo"/> <span>Node.js</span><span class="m-dot">▪</span>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/solidjs/solidjs-original.svg" class="m-logo"/> <span>Solidity</span><span class="m-dot">▪</span>
+      <span>Hardhat</span><span class="m-dot">▪</span>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" class="m-logo"/> <span>MongoDB</span><span class="m-dot">▪</span>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" class="m-logo"/> <span>Python</span><span class="m-dot">▪</span>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" class="m-logo"/> <span>JavaScript</span><span class="m-dot">▪</span>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" class="m-logo" style="filter: invert(1);"/> <span>Express</span><span class="m-dot">▪</span>
+    </div>
+  </div>
+
+  <!-- CODE STATS (GITHUB) -->
+  <section id="stats" class="section">
+    <div class="container">
+      <div class="section-eyebrow">
+        <div class="section-rule"></div>
+        <span class="section-tag">Code Stats</span>
+        <span class="section-num">03 / 07</span>
+      </div>
+      <h2 class="section-title">
+        <span class="filled">GitHub</span><br>
+        <span class="outline">Activity</span>
+      </h2>
+      <div class="stats-grid">
+        <div class="card stats-card" id="github-graph-card">
+          <div class="stats-card-bg"></div>
+          <div class="stats-card-content">
+            <h3 class="stats-card-title">Contribution Graph</h3>
+            <div class="gh-graph-wrap">
+              <img src="https://ghchart.rshah.org/ff2d55/ujjawal22tiwari" alt="Ujjawal Tiwari GitHub Chart" class="gh-chart-img" />
+            </div>
+            <a href="https://github.com/ujjawal22tiwari" target="_blank" rel="noopener" class="stats-link">github.com/ujjawal22tiwari ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-eyebrow">
+        <div class="section-rule"></div>
+        <span class="section-tag">Projects</span>
+        <span class="section-num">04 / 07</span>
+      </div>
+      <h2 class="section-title">
+        <span class="filled">Things I've</span><br>
+        <span class="outline">Built</span>
+      </h2>
+      <div class="projects-grid">
+
+        <!-- PROJECT 01: MANOJ ASSOCIATES -->
+        <div class="project-card featured project-live" id="project-manoj">
+          <div class="project-num">01</div>
+          <div class="project-top">
+            <div class="project-icon">🏗️</div>
+            <div class="project-badge-row">
+              <span class="project-badge">Featured</span>
+              <a href="https://manojassociates.com" target="_blank" rel="noopener" class="project-live-link" id="manoj-live-link">
+                <span class="live-dot"></span> Live Site ↗
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Manoj Associates</h3>
+          <p class="project-period">Jan '26 — Jan '26 · Client Website</p>
+          <p class="project-desc">Designed and developed a full premium corporate website for Manoj Associates — a leading construction &amp; infrastructure firm. Delivered a high-end, dark-themed business presence featuring animated hero sliders, project showcases, service grids, and a fully responsive layout. Built to client specifications and live in production.</p>
+          <div class="project-highlights">
+            <div class="highlight-item"><span class="highlight-num">✓</span><span>Animated hero image slider</span></div>
+            <div class="highlight-item"><span class="highlight-num">✓</span><span>Project portfolio gallery</span></div>
+            <div class="highlight-item"><span class="highlight-num">✓</span><span>Premium dark corporate theme</span></div>
+            <div class="highlight-item"><span class="highlight-num">✓</span><span>Live in production</span></div>
+          </div>
+          <div class="tech-tags">
+            <span class="tech-tag">HTML5</span>
+            <span class="tech-tag">CSS3</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">Responsive Design</span>
+            <span class="tech-tag">Animation</span>
+            <span class="tech-tag">Client Project</span>
+          </div>
+        </div>
+
+        <div class="projects-divider"></div>
+
+        <!-- PROJECT 02: NOMIIX -->
+        <div class="project-card" id="project-nomiix">
+          <div class="project-num">02</div>
+          <div class="project-top">
+            <div class="project-icon">💎</div>
+            <span class="project-badge project-badge-outline">Web3</span>
+          </div>
+          <h3 class="project-title">Nomiix</h3>
+          <p class="project-period">Oct '25 — Nov '25</p>
+          <p class="project-desc">Seamless blockchain transaction workflows via Solidity smart contracts and Ethers.js inside a Chrome extension. Full on-chain interaction from your browser.</p>
+          <div class="tech-tags">
+            <span class="tech-tag">Solidity</span>
+            <span class="tech-tag">Ethers.js</span>
+            <span class="tech-tag">Chrome Extension</span>
+            <span class="tech-tag">Web3</span>
+          </div>
+        </div>
+
+        <!-- PROJECT 03: LOTTERY DAPP -->
+        <div class="project-card" id="project-lottery">
+          <div class="project-num">03</div>
+          <div class="project-top">
+            <div class="project-icon">🎲</div>
+            <div class="project-badge-row">
+              <span class="project-badge project-badge-outline">DApp</span>
+              <a href="https://ujjawal22tiwari.github.io/lottery/" target="_blank" rel="noopener" class="project-live-link">
+                <span class="live-dot"></span> Live Site ↗
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Lottery DApp</h3>
+          <p class="project-period">Jun '25 — Jun '25</p>
+          <p class="project-desc">On-chain Lottery DApp with provably fair draws and automated payouts. MetaMask wallet integration. Fully decentralized, transparent, and tamper-proof.</p>
+          <div class="tech-tags">
+            <span class="tech-tag">Solidity</span>
+            <span class="tech-tag">Hardhat</span>
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">MetaMask</span>
+          </div>
+        </div>
+
+        <!-- PROJECT 04: CHAI DAPP -->
+        <div class="project-card" id="project-chai">
+          <div class="project-num">04</div>
+          <div class="project-top">
+            <div class="project-icon">☕</div>
+            <div class="project-badge-row">
+              <span class="project-badge project-badge-outline">DApp</span>
+              <a href="https://ujjawal22tiwari.github.io/chai-app/" target="_blank" rel="noopener" class="project-live-link">
+                <span class="live-dot"></span> Live Site ↗
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Chai DApp</h3>
+          <p class="project-period">Recent Project</p>
+          <p class="project-desc">A Web3 "Buy Me a Chai" decentralized application. Built to allow users to send ETH and leave on-chain messages for creators using smart contracts.</p>
+          <div class="tech-tags">
+            <span class="tech-tag">Solidity</span>
+            <span class="tech-tag">Hardhat</span>
+            <span class="tech-tag">Ethers.js</span>
+            <span class="tech-tag">React</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENT WORK -->
+  <section id="clients" class="section section-dark">
+    <div class="container">
+      <div class="section-eyebrow">
+        <div class="section-rule"></div>
+        <span class="section-tag">Client Work</span>
+        <span class="section-num">05 / 07</span>
+      </div>
+      <h2 class="section-title">
+        <span class="filled">Built For</span><br>
+        <span class="outline">Clients</span>
+      </h2>
+
+      <div class="client-work-grid">
+
+        <!-- MANOJ ASSOCIATES -->
+        <div class="client-card" id="client-manoj">
+          <div class="client-card-left">
+            <div class="client-index">01</div>
+            <div class="client-info">
+              <div class="client-category">Construction &amp; Infrastructure</div>
+              <h3 class="client-name">Manoj Associates</h3>
+              <p class="client-url">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="12" height="12"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                manojassociates.com
+              </p>
+              <p class="client-brief">A premium corporate website built for one of the region's leading construction &amp; infrastructure firms. The project required a powerful, authoritative digital presence to impress enterprise-level clients and showcase their massive infrastructure portfolio.</p>
+            </div>
+          </div>
+          <div class="client-card-right">
+            <div class="client-deliverables">
+              <div class="deliver-title">What I Delivered</div>
+              <ul class="deliver-list">
+                <li><span class="deliver-dot"></span>Full corporate website design &amp; development</li>
+                <li><span class="deliver-dot"></span>Animated hero image slider</li>
+                <li><span class="deliver-dot"></span>Project portfolio gallery with filters</li>
+                <li><span class="deliver-dot"></span>Services &amp; team showcase pages</li>
+                <li><span class="deliver-dot"></span>Fully responsive mobile layout</li>
+                <li><span class="deliver-dot"></span>SEO-optimized structure</li>
+              </ul>
+            </div>
+            <div class="client-stack">
+              <span class="client-tech">HTML5</span>
+              <span class="client-tech">CSS3</span>
+              <span class="client-tech">JavaScript</span>
+              <span class="client-tech">Responsive</span>
+              <span class="client-tech">Animation</span>
+            </div>
+            <a href="https://manojassociates.com" target="_blank" rel="noopener" class="client-cta" id="client-manoj-link">
+              <span class="live-dot"></span>
+              Visit Live Site
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M7 17L17 7M7 7h10v10"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="clients-note">Interested in working together? <a href="#contact" class="clients-note-link">Let's talk →</a></p>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="section">
+    <div class="container">
+      <div class="section-eyebrow">
+        <div class="section-rule"></div>
+        <span class="section-tag">Testimonials</span>
+      </div>
+      <div class="testimo-header">
+        <h2 class="section-title" style="margin-bottom: 0;">
+          <span class="filled">Words from</span><br>
+          <span class="outline">Partners</span>
+        </h2>
+        <button id="open-testimo-btn" class="btn btn-outline" style="margin-top: 10px;">+ Write a Review</button>
+      </div>
+      <div class="testimo-grid">
+        <div class="testimo-card card">
+          <div class="quote-icon">"</div>
+          <p class="testimo-text">Ujjawal architected our entire client-facing web application with incredible precision. His full-stack capabilities are unmatched. He delivered a seamless, high-performance system ahead of schedule.</p>
+          <div class="testimo-author">
+             <div class="author-info">
+               <h4>The Skybrisk</h4>
+               <span>Internship Manager</span>
+             </div>
+          </div>
+        </div>
+        <div class="testimo-card card">
+          <div class="quote-icon">"</div>
+          <p class="testimo-text">We needed a premium web presence that reflected our multi-million dollar infrastructure projects. Ujjawal exceeded our expectations, delivering an absolute masterpiece of a corporate website.</p>
+          <div class="testimo-author">
+             <div class="author-info">
+               <h4>Manoj Associates</h4>
+               <span>Director</span>
+             </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-dark">
+    <div class="container">
+      <div class="section-eyebrow">
+        <div class="section-rule"></div>
+        <span class="section-tag">Skills</span>
+        <span class="section-num">06 / 07</span>
+      </div>
+      <h2 class="section-title">
+        <span class="filled">Tech</span><br>
+        <span class="outline">Arsenal</span>
+      </h2>
+      <div class="skills-grid">
+
+        <div class="skill-card" id="skill-backend">
+          <div class="skill-card-num">01</div>
+          <div class="skill-label">Backend Systems</div>
+          <div class="pills">
+            <span class="pill">Node.js</span>
+            <span class="pill">Express.js</span>
+            <span class="pill">REST APIs</span>
+            <span class="pill">Mongoose</span>
+            <span class="pill">MongoDB Atlas</span>
+          </div>
+        </div>
+
+        <div class="skill-card" id="skill-frontend">
+          <div class="skill-card-num">02</div>
+          <div class="skill-label">Frontend & Web</div>
+          <div class="pills">
+            <span class="pill">React</span>
+            <span class="pill">Web3 Wallet</span>
+            <span class="pill">MetaMask</span>
+            <span class="pill">Network Switch</span>
+          </div>
+        </div>
+
+        <div class="skill-card" id="skill-blockchain">
+          <div class="skill-card-num">03</div>
+          <div class="skill-label">Blockchain & Crypto</div>
+          <div class="pills">
+            <span class="pill pill-red">Solidity</span>
+            <span class="pill pill-red">Hardhat</span>
+            <span class="pill pill-red">Foundry</span>
+            <span class="pill pill-red">Ethers.js</span>
+            <span class="pill pill-red">Proxy Patterns</span>
+          </div>
+        </div>
+
+        <div class="skill-card" id="skill-data">
+          <div class="skill-card-num">04</div>
+          <div class="skill-label">Data & ML</div>
+          <div class="pills">
+            <span class="pill">Python</span>
+            <span class="pill">ML Basics</span>
+            <span class="pill">Model Integration</span>
+          </div>
+        </div>
+
+        <div class="skill-card" id="skill-devtools">
+          <div class="skill-card-num">05</div>
+          <div class="skill-label">Dev Tools</div>
+          <div class="pills">
+            <span class="pill">Git</span>
+            <span class="pill">GitHub</span>
+            <span class="pill">VS Code</span>
+          </div>
+        </div>
+
+        <div class="skill-card" id="skill-languages">
+          <div class="skill-card-num">06</div>
+          <div class="skill-label">Languages</div>
+          <div class="pills">
+            <span class="pill">Hindi</span>
+            <span class="pill">English</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-eyebrow">
+        <div class="section-rule"></div>
+        <span class="section-tag">Contact</span>
+        <span class="section-num">07 / 07</span>
+      </div>
+      <div class="contact-wrapper">
+        
+        <!-- LEFT: Contact Info -->
+        <div class="contact-left">
+          <h2 class="section-title">
+            <span class="filled">Let's Build</span><br>
+            <span class="outline">Together</span>
+          </h2>
+          <p class="contact-intro">Whether it's a project, a job opportunity, or just some feedback on my portfolio — I'd love to hear from you. Drop a message!</p>
+          
+          <div class="contact-info-stack">
+            <a href="mailto:ujjawal.0x@gmail.com" class="c-info-item">
+              <div class="c-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+              <div class="c-info-text">
+                <span class="c-info-label">Email Me</span>
+                <span class="c-info-value">ujjawal.0x@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:7238968662" class="c-info-item">
+              <div class="c-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.87 9.8a19.79 19.79 0 01-3.07-8.63A2 2 0 012.78 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 7.91a16 16 0 006 6l.91-.91a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+              <div class="c-info-text">
+                <span class="c-info-label">Call / WhatsApp</span>
+                <span class="c-info-value">+91 72389 68662</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/ujjawaltiwari/" target="_blank" rel="noopener" class="c-info-item">
+              <div class="c-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
+              <div class="c-info-text">
+                <span class="c-info-label">LinkedIn</span>
+                <span class="c-info-value">Connect with me</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- RIGHT: Feedback Form -->
+        <div class="contact-right">
+          <form id="feedback-form" class="contact-form card reveal" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="9ceb0a2e-df05-40d2-b1cb-7648bc5ef636">
+            <input type="hidden" name="subject" value="New Portfolio Feedback!">
+            
+            <h3 class="form-title">Send Message / Feedback</h3>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Hey Ujjawal, loved your portfolio!..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-red form-submit-btn">Send Message</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <img src="logo.png" alt="UT Logo" class="footer-logo-img" />
+        <p class="footer-text">Designed &amp; Built by Ujjawal Tiwari · 2026</p>
+        <!-- <p class="footer-sub">Made with ❤️ &amp; ☕</p> -->
+      </div>
+    </div>
+  </footer>
+
+  <!-- TESTIMONIAL MODAL -->
+  <div id="testimo-modal" class="modal-overlay">
+    <div class="modal-content card">
+      <button id="close-testimo-btn" class="modal-close">&times;</button>
+      <h3 class="form-title" style="margin-bottom: 24px;">Write a Review</h3>
+      <form id="testimo-form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="9ceb0a2e-df05-40d2-b1cb-7648bc5ef636">
+        <input type="hidden" name="subject" value="New Client Testimonial!">
+        
+        <div class="form-group">
+          <label for="t-name">Name & Company</label>
+          <input type="text" id="t-name" name="name" placeholder="John Doe, CEO at XYZ" required />
+        </div>
+        <div class="form-group" style="margin-top: 16px;">
+          <label for="t-message">Your Review</label>
+          <textarea id="t-message" name="message" rows="4" placeholder="Ujjawal is brilliant at..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-red form-submit-btn" style="margin-top: 24px;">Submit Review</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="toast-container">
+    <div class="toast-icon" id="toast-icon"></div>
+    <div class="toast-msg" id="toast-msg"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
