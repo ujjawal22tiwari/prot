@@ -7,7 +7,7 @@
   <meta name="description" content="Ujjawal Tiwari — Full-Stack Developer & Smart Contract Architect. Building scalable Web2 apps and secure Web3 DApps." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" href="logo.png" />
   <link rel="apple-touch-icon" href="logo.png" />
   <link rel="stylesheet" href="style.css" />
@@ -53,18 +53,27 @@
   <!-- HERO -->
   <section id="hero">
     <canvas id="heroCanvas"></canvas>
-    <div class="hero-bg-text">DEVELOPER</div>
-    <div class="hero-accent-bar"></div>
+    <!-- Doodles & Scribbles matching screenshot -->
+    <svg class="doodle doodle-sparkle" style="top: 25%; left: 45%; width: 28px; height: 28px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 3v6M12 15v6M3 12h6M15 12h6M5.6 5.6l4.2 4.2M14.2 14.2l4.2 4.2M18.4 5.6l-4.2 4.2M9.8 14.2l-4.2 4.2"/></svg>
+    <svg class="doodle doodle-star" style="top: 15%; left: 12%; width: 24px; height: 24px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+    <svg class="doodle doodle-arrow" style="top: 18%; right: 5%; width: 44px; height: 44px;" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><path d="M20,20 C50,20 80,40 80,70" /><polyline points="70,60 80,70 90,60" /></svg>
+
+    <div class="hero-bg-text">DEV</div>
 
     <div class="hero-grid">
 
       <!-- TEXT -->
-      <div class="hero-text">
-        <div class="hero-label">Full-Stack &amp; Web3 Developer</div>
+      <div class="hero-text" style="position: relative;">
+        <!-- Yellow Post-It note on the left side of the hero -->
+        <div class="sticky-note" style="left: -120px; top: 20px;">
+          Not just another developer. ⚡
+        </div>
+
+        <div class="highlight-badge">BUILDING MOMENTUM</div>
 
         <h1 class="hero-name">
           <span class="first">Ujjawal</span>
-          <span class="last" data-text="Tiwari">Tiwari</span>
+          <span class="last">Tiwari</span>
         </h1>
 
         <div class="hero-typed-row">
@@ -205,8 +214,32 @@
       </h2>
       <div class="timeline" id="timeline">
 
-        <div class="timeline-item reveal" id="exp-skybrisk">
+        <div class="timeline-item reveal" id="exp-prodesk">
           <div class="timeline-dot active"></div>
+          <div class="exp-content card">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">Full Stack Developer Intern</h3>
+                <span class="exp-company">Prodesk IT</span>
+              </div>
+              <div class="exp-meta">
+                <span class="exp-date">Jun '26 — Present</span>
+                <span class="exp-badge active-badge">Active</span>
+              </div>
+            </div>
+            <p class="exp-desc">Engineering robust full-stack applications with modular React architecture, highly optimized Node.js backends, and responsive UI components.</p>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Express</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">Full-Stack</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" id="exp-skybrisk">
+          <div class="timeline-dot"></div>
           <div class="exp-content card">
             <div class="exp-header">
               <div>
@@ -299,9 +332,9 @@
           <div class="stats-card-content">
             <h3 class="stats-card-title">Contribution Graph</h3>
             <div class="gh-graph-wrap">
-              <img src="https://ghchart.rshah.org/ff2d55/ujjawal22tiwari" alt="Ujjawal Tiwari GitHub Chart" class="gh-chart-img" />
+              <img src="https://ghchart.rshah.org/1A1AFF/ujjawal51" alt="Ujjawal Tiwari GitHub Chart" class="gh-chart-img" />
             </div>
-            <a href="https://github.com/ujjawal22tiwari" target="_blank" rel="noopener" class="stats-link">github.com/ujjawal22tiwari ↗</a>
+            <a href="https://github.com/ujjawal51" target="_blank" rel="noopener" class="stats-link">github.com/ujjawal51 ↗</a>
           </div>
         </div>
       </div>
@@ -380,7 +413,7 @@
             <div class="project-icon">🎲</div>
             <div class="project-badge-row">
               <span class="project-badge project-badge-outline">DApp</span>
-              <a href="https://ujjawal22tiwari.github.io/lottery/" target="_blank" rel="noopener" class="project-live-link">
+              <a href="https://ujjawal51.github.io/lottery/" target="_blank" rel="noopener" class="project-live-link">
                 <span class="live-dot"></span> Live Site ↗
               </a>
             </div>
@@ -403,7 +436,7 @@
             <div class="project-icon">☕</div>
             <div class="project-badge-row">
               <span class="project-badge project-badge-outline">DApp</span>
-              <a href="https://ujjawal22tiwari.github.io/chai-app/" target="_blank" rel="noopener" class="project-live-link">
+              <a href="https://ujjawal51.github.io/chai-app/" target="_blank" rel="noopener" class="project-live-link">
                 <span class="live-dot"></span> Live Site ↗
               </a>
             </div>
@@ -501,9 +534,10 @@
       </div>
       <div class="testimo-grid">
         <div class="testimo-card card">
-          <div class="quote-icon">"</div>
+          <div class="quote-icon">“</div>
           <p class="testimo-text">Ujjawal architected our entire client-facing web application with incredible precision. His full-stack capabilities are unmatched. He delivered a seamless, high-performance system ahead of schedule.</p>
           <div class="testimo-author">
+             <div class="author-avatar">S</div>
              <div class="author-info">
                <h4>The Skybrisk</h4>
                <span>Internship Manager</span>
@@ -511,9 +545,10 @@
           </div>
         </div>
         <div class="testimo-card card">
-          <div class="quote-icon">"</div>
+          <div class="quote-icon">“</div>
           <p class="testimo-text">We needed a premium web presence that reflected our multi-million dollar infrastructure projects. Ujjawal exceeded our expectations, delivering an absolute masterpiece of a corporate website.</p>
           <div class="testimo-author">
+             <div class="author-avatar">M</div>
              <div class="author-info">
                <h4>Manoj Associates</h4>
                <span>Director</span>

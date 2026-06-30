@@ -131,8 +131,8 @@ class P {
     ctx.beginPath();
     ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
     ctx.fillStyle = this.isRed
-      ? `rgba(255,45,85,${Math.max(0, this.op)})`
-      : `rgba(255,255,255,${Math.max(0, this.op * 0.4)})`;
+      ? `rgba(26,26,255,${Math.max(0, this.op)})`
+      : `rgba(0,0,0,${Math.max(0, this.op * 0.3)})`;
     ctx.fill();
   }
 }
@@ -148,9 +148,9 @@ initP();
   ctx.clearRect(0, 0, canvas.width, canvas.height);
 
   // vignette
-  const g = ctx.createRadialGradient(canvas.width/2, canvas.height/2, 0, canvas.width/2, canvas.height/2, canvas.width * 0.8);
-  g.addColorStop(0, 'rgba(20,0,5,0.3)');
-  g.addColorStop(1, 'rgba(0,0,0,0.95)');
+  const g = ctx.createRadialGradient(canvas.width/2, canvas.height/2, 0, canvas.width/2, canvas.height/2, canvas.width * 0.7);
+  g.addColorStop(0, 'rgba(240,240,255,0.2)');
+  g.addColorStop(1, 'rgba(255,255,255,0.0)');
   ctx.fillStyle = g;
   ctx.fillRect(0, 0, canvas.width, canvas.height);
 
@@ -160,7 +160,7 @@ initP();
       const d = Math.hypot(a.x - b.x, a.y - b.y);
       if (d < 80) {
         ctx.beginPath();
-        ctx.strokeStyle = `rgba(255,45,85,${(1 - d/80) * 0.07})`;
+        ctx.strokeStyle = `rgba(26,26,255,${(1 - d/80) * 0.06})`;
         ctx.lineWidth = 0.5;
         ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y);
         ctx.stroke();
